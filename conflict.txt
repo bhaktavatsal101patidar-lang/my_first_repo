@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 from a
+=======
+Change from b
+>>>>>>> branch-b
